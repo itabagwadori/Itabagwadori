@@ -1,5 +1,4 @@
-
-  <p align="center">
-  <img src="b56093d2c7b7bbe79729a9aa67ae71a8.jpg" width="550">
-</p>
-                                           
+<p align="center">
+<a href="https://guns.lol/zaff">
+  <img src="1000017120-removebg-preview.png" width="300">
+</a>
