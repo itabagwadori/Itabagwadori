@@ -1,4 +1,6 @@
 <p align="center">
 <a href="https://guns.lol/zaff">
-  <img src="1000017120-removebg-preview.png" width="300">
+  <img src="Screenshot_20261129-121438~2.jpg" width="300">
 </a>
+<p align="center">
+ #wigstand 
