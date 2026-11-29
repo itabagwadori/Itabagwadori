@@ -4,3 +4,6 @@
 </a>
 <p align="center">
  #wigstand 
+  <p align="center">
+<img src="IMG_20261129_184538_885.webp" width="200">
+</a>
